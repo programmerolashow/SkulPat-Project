@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "WindowsApplicationClassActivity1", "WindowsApplicationClassActivity1\WindowsApplicationClassActivity1.vbproj", "{8EFCED39-5A32-40A4-8500-1C70F0701BFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EFCED39-5A32-40A4-8500-1C70F0701BFD}.Debug|x86.ActiveCfg = Debug|x86
+		{8EFCED39-5A32-40A4-8500-1C70F0701BFD}.Debug|x86.Build.0 = Debug|x86
+		{8EFCED39-5A32-40A4-8500-1C70F0701BFD}.Release|x86.ActiveCfg = Release|x86
+		{8EFCED39-5A32-40A4-8500-1C70F0701BFD}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
